@@ -1,0 +1,87 @@
+{
+ "version": 1,
+ "updated": "2026-12-07",
+ "products": [
+  {
+   "package": "ca.abstarstudio.babytracker",
+   "name": "A&B Baby Tracker",
+   "tagline": "Feeds, sleep & diapers — calmly logged.",
+   "icon": "icons/ca.abstarstudio.babytracker.webp",
+   "play": "https://play.google.com/store/apps/details?id=ca.abstarstudio.babytracker",
+   "category": "app",
+   "order": 1
+  },
+  {
+   "package": "ca.abstarstudio.babydreamsounds",
+   "name": "A&B Baby Dream Sounds",
+   "tagline": "Sleep sounds for babies",
+   "icon": "icons/ca.abstarstudio.babydreamsounds.webp",
+   "play": "https://play.google.com/store/apps/details?id=ca.abstarstudio.babydreamsounds",
+   "category": "app",
+   "order": 2
+  },
+  {
+   "package": "ca.abstarstudio.dreamsounds",
+   "name": "A&B Dream Sounds",
+   "tagline": "Sleep & relaxation sounds",
+   "icon": "icons/ca.abstarstudio.dreamsounds.webp",
+   "play": "https://play.google.com/store/apps/details?id=ca.abstarstudio.dreamsounds",
+   "category": "app",
+   "order": 3
+  },
+  {
+   "package": "ca.abstarstudio.plantcare",
+   "name": "A&B Plant Care",
+   "tagline": "Never forget a watering",
+   "icon": "icons/ca.abstarstudio.plantcare.webp",
+   "play": "https://play.google.com/store/apps/details?id=ca.abstarstudio.plantcare",
+   "category": "app",
+   "order": 4
+  },
+  {
+   "package": "ca.abstarstudio.dailyroutine",
+   "name": "Daily Routine — Focus Timer",
+   "tagline": "A calm day, planned",
+   "icon": "icons/ca.abstarstudio.dailyroutine.webp",
+   "play": "https://play.google.com/store/apps/details?id=ca.abstarstudio.dailyroutine",
+   "category": "app",
+   "order": 5
+  },
+  {
+   "package": "ca.abstarstudio.mileagetracker",
+   "name": "Mileage Tracker: GPS Logbook",
+   "tagline": "Trips & expenses, logged",
+   "icon": "icons/ca.abstarstudio.mileagetracker.webp",
+   "play": "https://play.google.com/store/apps/details?id=ca.abstarstudio.mileagetracker",
+   "category": "app",
+   "order": 6
+  },
+  {
+   "package": "ca.abstarstudio.passportphoto",
+   "name": "Passport Photo Maker",
+   "tagline": "ID photos at home",
+   "icon": "icons/ca.abstarstudio.passportphoto.webp",
+   "play": "https://play.google.com/store/apps/details?id=ca.abstarstudio.passportphoto",
+   "category": "app",
+   "order": 7
+  },
+  {
+   "package": "ca.abstarstudio.restorephotos",
+   "name": "A&B Restore Old Photos",
+   "tagline": "Bring old photos back",
+   "icon": "icons/ca.abstarstudio.restorephotos.webp",
+   "play": "https://play.google.com/store/apps/details?id=ca.abstarstudio.restorephotos",
+   "category": "app",
+   "order": 8
+  },
+  {
+   "package": "ca.abstarstudio.homeinventory",
+   "name": "A&B Home Inventory & Proof",
+   "tagline": "Rooms, items & receipts, catalogued",
+   "icon": "icons/ca.abstarstudio.homeinventory.webp",
+   "play": "https://play.google.com/store/apps/details?id=ca.abstarstudio.homeinventory",
+   "category": "app",
+   "order": 9
+  }
+ ]
+}
