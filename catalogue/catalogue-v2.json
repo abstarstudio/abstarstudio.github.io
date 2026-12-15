@@ -1,0 +1,583 @@
+{
+ "schemaVersion": 2,
+ "catalogueId": "abstarstudio-unified-discovery-catalogue",
+ "catalogueRevision": 1,
+ "updatedAt": "2026-12-15",
+ "cacheMaxAge": 3600,
+ "taxonomyVersion": 1,
+ "categories": [
+  {
+   "id": "01",
+   "kind": "game",
+   "name": "Puzzle & Logic",
+   "order": 1
+  },
+  {
+   "id": "02",
+   "kind": "game",
+   "name": "Match & Tile",
+   "order": 2
+  },
+  {
+   "id": "03",
+   "kind": "game",
+   "name": "Merge & Combine",
+   "order": 3
+  },
+  {
+   "id": "04",
+   "kind": "game",
+   "name": "Solitaire & Card",
+   "order": 4
+  },
+  {
+   "id": "05",
+   "kind": "game",
+   "name": "Board & Tabletop",
+   "order": 5
+  },
+  {
+   "id": "06",
+   "kind": "game",
+   "name": "Arcade & Reflex",
+   "order": 6
+  },
+  {
+   "id": "07",
+   "kind": "game",
+   "name": "Runner & Platform",
+   "order": 7
+  },
+  {
+   "id": "08",
+   "kind": "game",
+   "name": "Racing & Driving",
+   "order": 8
+  },
+  {
+   "id": "09",
+   "kind": "game",
+   "name": "Action & Combat",
+   "order": 9
+  },
+  {
+   "id": "10",
+   "kind": "game",
+   "name": "Strategy & Defense",
+   "order": 10
+  },
+  {
+   "id": "11",
+   "kind": "game",
+   "name": "Simulation & Life",
+   "order": 11
+  },
+  {
+   "id": "12",
+   "kind": "game",
+   "name": "Building & Tycoon",
+   "order": 12
+  },
+  {
+   "id": "13",
+   "kind": "game",
+   "name": "Adventure & Exploration",
+   "order": 13
+  },
+  {
+   "id": "14",
+   "kind": "game",
+   "name": "Sports & Skill",
+   "order": 14
+  },
+  {
+   "id": "15",
+   "kind": "game",
+   "name": "Word & Trivia",
+   "order": 15
+  },
+  {
+   "id": "16",
+   "kind": "game",
+   "name": "Music & Rhythm",
+   "order": 16
+  },
+  {
+   "id": "17",
+   "kind": "game",
+   "name": "Hidden Object & Search",
+   "order": 17
+  },
+  {
+   "id": "18",
+   "kind": "game",
+   "name": "Sandbox & Creative",
+   "order": 18
+  },
+  {
+   "id": "19",
+   "kind": "game",
+   "name": "Idle & Incremental",
+   "order": 19
+  },
+  {
+   "id": "20",
+   "kind": "game",
+   "name": "Educational & Learning",
+   "order": 20
+  },
+  {
+   "id": "A01",
+   "kind": "app",
+   "name": "Parenting & Baby Care",
+   "order": 1
+  },
+  {
+   "id": "A02",
+   "kind": "app",
+   "name": "Audio, Sleep & Relaxation",
+   "order": 2
+  },
+  {
+   "id": "A03",
+   "kind": "app",
+   "name": "Productivity & Daily Planning",
+   "order": 3
+  },
+  {
+   "id": "A04",
+   "kind": "app",
+   "name": "Travel & Mobility",
+   "order": 4
+  },
+  {
+   "id": "A05",
+   "kind": "app",
+   "name": "Home, Plants & Gardening",
+   "order": 5
+  },
+  {
+   "id": "A06",
+   "kind": "app",
+   "name": "Photo Editing & Restoration",
+   "order": 6
+  },
+  {
+   "id": "A07",
+   "kind": "app",
+   "name": "Identity & Document Photography",
+   "order": 7
+  },
+  {
+   "id": "A08",
+   "kind": "app",
+   "name": "Personal Records & Tracking",
+   "order": 8
+  },
+  {
+   "id": "A09",
+   "kind": "app",
+   "name": "Finance & Expense Management",
+   "order": 9
+  }
+ ],
+ "families": [
+  {
+   "id": "drop_merge",
+   "name": "Drop Merge",
+   "categoryId": "03"
+  },
+  {
+   "id": "ab_merge",
+   "name": "A&B Merge",
+   "categoryId": "03"
+  },
+  {
+   "id": "shoprio_match",
+   "name": "Shoprio Match",
+   "categoryId": "02"
+  },
+  {
+   "id": "solitaire",
+   "name": "Solitaire",
+   "categoryId": "04"
+  },
+  {
+   "id": "petalwood_block",
+   "name": "Petalwood Block Puzzle",
+   "categoryId": "01"
+  },
+  {
+   "id": "blast_cube",
+   "name": "Blast Cube Puzzle",
+   "categoryId": "01"
+  },
+  {
+   "id": "train_detective",
+   "name": "Train Detective",
+   "categoryId": "17"
+  },
+  {
+   "id": "baby_tracker",
+   "name": "Baby Tracker",
+   "categoryId": "A01"
+  },
+  {
+   "id": "baby_dream_sounds",
+   "name": "Baby Dream Sounds",
+   "categoryId": "A02"
+  },
+  {
+   "id": "dream_sounds",
+   "name": "Dream Sounds",
+   "categoryId": "A02"
+  },
+  {
+   "id": "daily_routine",
+   "name": "Daily Routine",
+   "categoryId": "A03"
+  },
+  {
+   "id": "mileage_tracker",
+   "name": "Mileage Tracker",
+   "categoryId": "A04"
+  },
+  {
+   "id": "plant_care",
+   "name": "Plant Care",
+   "categoryId": "A05"
+  },
+  {
+   "id": "restore_photos",
+   "name": "Restore Old Photos",
+   "categoryId": "A06"
+  },
+  {
+   "id": "passport_photo",
+   "name": "Passport Photo Maker",
+   "categoryId": "A07"
+  },
+  {
+   "id": "home_inventory",
+   "name": "Home Inventory & Proof",
+   "categoryId": "A08"
+  }
+ ],
+ "products": [
+  {
+   "id": "fruit",
+   "name": "Fruit",
+   "type": "game",
+   "packageName": null,
+   "categoryId": "03",
+   "familyId": "drop_merge",
+   "status": "DRAFT",
+   "storeUrl": null,
+   "icon": null,
+   "tagline": null
+  },
+  {
+   "id": "sea",
+   "name": "Sea",
+   "type": "game",
+   "packageName": null,
+   "categoryId": "03",
+   "familyId": "drop_merge",
+   "status": "DRAFT",
+   "storeUrl": null,
+   "icon": null,
+   "tagline": null
+  },
+  {
+   "id": "jupiter",
+   "name": "Jupiter",
+   "type": "game",
+   "packageName": null,
+   "categoryId": "03",
+   "familyId": "drop_merge",
+   "status": "DRAFT",
+   "storeUrl": null,
+   "icon": null,
+   "tagline": null
+  },
+  {
+   "id": "combined",
+   "name": "A&B Merge World",
+   "type": "game",
+   "packageName": "ca.abstarstudio.mergeworld",
+   "categoryId": "03",
+   "familyId": "drop_merge",
+   "status": "DRAFT",
+   "storeUrl": null,
+   "icon": null,
+   "tagline": null
+  },
+  {
+   "id": "merge",
+   "name": "A&B Merge",
+   "type": "game",
+   "packageName": "ca.abstarstudio.mergegame",
+   "categoryId": "03",
+   "familyId": "ab_merge",
+   "status": "SCHEDULED",
+   "storeUrl": null,
+   "icon": null,
+   "tagline": null
+  },
+  {
+   "id": "ca.abstarstudio.triplematch",
+   "name": "A&B Shoprio Match",
+   "type": "game",
+   "packageName": "ca.abstarstudio.triplematch",
+   "categoryId": "02",
+   "familyId": "shoprio_match",
+   "status": "LIVE",
+   "storeUrl": "https://play.google.com/store/apps/details?id=ca.abstarstudio.triplematch",
+   "icon": "icons/ca.abstarstudio.triplematch.webp",
+   "tagline": "Match 3 in a street of little shops"
+  },
+  {
+   "id": "solitaire",
+   "name": "Solitaire",
+   "type": "game",
+   "packageName": null,
+   "categoryId": "04",
+   "familyId": "solitaire",
+   "status": "DRAFT",
+   "storeUrl": null,
+   "icon": null,
+   "tagline": null
+  },
+  {
+   "id": "petalwood",
+   "name": "Petalwood: Block Puzzle",
+   "type": "game",
+   "packageName": null,
+   "categoryId": "01",
+   "familyId": "petalwood_block",
+   "status": "DRAFT",
+   "storeUrl": null,
+   "icon": null,
+   "tagline": null
+  },
+  {
+   "id": "blast",
+   "name": "A&B Star: Blast Cube Puzzle",
+   "type": "game",
+   "packageName": null,
+   "categoryId": "01",
+   "familyId": "blast_cube",
+   "status": "DRAFT",
+   "storeUrl": null,
+   "icon": null,
+   "tagline": null
+  },
+  {
+   "id": "train",
+   "name": "A&B Train Detective",
+   "type": "game",
+   "packageName": null,
+   "categoryId": "17",
+   "familyId": "train_detective",
+   "status": "DRAFT",
+   "storeUrl": null,
+   "icon": null,
+   "tagline": null
+  },
+  {
+   "id": "ca.abstarstudio.babytracker",
+   "name": "A&B Baby Tracker",
+   "type": "app",
+   "packageName": "ca.abstarstudio.babytracker",
+   "categoryId": "A01",
+   "familyId": "baby_tracker",
+   "status": "LIVE",
+   "storeUrl": "https://play.google.com/store/apps/details?id=ca.abstarstudio.babytracker",
+   "icon": "icons/ca.abstarstudio.babytracker.webp",
+   "tagline": "Feeds, sleep & diapers — calmly logged.",
+   "shortDescription": "Log feeds, sleep and diaper changes in seconds — even one-handed at 3 a.m."
+  },
+  {
+   "id": "ca.abstarstudio.babydreamsounds",
+   "name": "A&B Baby Dream Sounds",
+   "type": "app",
+   "packageName": "ca.abstarstudio.babydreamsounds",
+   "categoryId": "A02",
+   "familyId": "baby_dream_sounds",
+   "status": "LIVE",
+   "storeUrl": "https://play.google.com/store/apps/details?id=ca.abstarstudio.babydreamsounds",
+   "icon": "icons/ca.abstarstudio.babydreamsounds.webp",
+   "tagline": "Sleep sounds for babies",
+   "shortDescription": "Soothing sleep sounds that help your baby drift off and stay asleep."
+  },
+  {
+   "id": "ca.abstarstudio.dreamsounds",
+   "name": "A&B Dream Sounds",
+   "type": "app",
+   "packageName": "ca.abstarstudio.dreamsounds",
+   "categoryId": "A02",
+   "familyId": "dream_sounds",
+   "status": "LIVE",
+   "storeUrl": "https://play.google.com/store/apps/details?id=ca.abstarstudio.dreamsounds",
+   "icon": "icons/ca.abstarstudio.dreamsounds.webp",
+   "tagline": "Sleep & relaxation sounds",
+   "shortDescription": "Calming soundscapes for deeper sleep and relaxation."
+  },
+  {
+   "id": "ca.abstarstudio.dailyroutine",
+   "name": "Daily Routine — Focus Timer",
+   "type": "app",
+   "packageName": "ca.abstarstudio.dailyroutine",
+   "categoryId": "A03",
+   "familyId": "daily_routine",
+   "status": "LIVE",
+   "storeUrl": "https://play.google.com/store/apps/details?id=ca.abstarstudio.dailyroutine",
+   "icon": "icons/ca.abstarstudio.dailyroutine.webp",
+   "tagline": "A calm day, planned",
+   "shortDescription": "Plan your day in calm, focused blocks with a gentle focus timer."
+  },
+  {
+   "id": "ca.abstarstudio.mileagetracker",
+   "name": "Mileage Tracker: GPS Logbook",
+   "type": "app",
+   "packageName": "ca.abstarstudio.mileagetracker",
+   "categoryId": "A04",
+   "familyId": "mileage_tracker",
+   "status": "LIVE",
+   "storeUrl": "https://play.google.com/store/apps/details?id=ca.abstarstudio.mileagetracker",
+   "icon": "icons/ca.abstarstudio.mileagetracker.webp",
+   "tagline": "Trips & expenses, logged",
+   "shortDescription": "Automatically log trips and mileage for taxes and expense claims."
+  },
+  {
+   "id": "ca.abstarstudio.plantcare",
+   "name": "A&B Plant Care",
+   "type": "app",
+   "packageName": "ca.abstarstudio.plantcare",
+   "categoryId": "A05",
+   "familyId": "plant_care",
+   "status": "LIVE",
+   "storeUrl": "https://play.google.com/store/apps/details?id=ca.abstarstudio.plantcare",
+   "icon": "icons/ca.abstarstudio.plantcare.webp",
+   "tagline": "Never forget a watering",
+   "shortDescription": "Watering reminders so every plant gets cared for on time."
+  },
+  {
+   "id": "ca.abstarstudio.restorephotos",
+   "name": "A&B Restore Old Photos",
+   "type": "app",
+   "packageName": "ca.abstarstudio.restorephotos",
+   "categoryId": "A06",
+   "familyId": "restore_photos",
+   "status": "LIVE",
+   "storeUrl": "https://play.google.com/store/apps/details?id=ca.abstarstudio.restorephotos",
+   "icon": "icons/ca.abstarstudio.restorephotos.webp",
+   "tagline": "Bring old photos back",
+   "shortDescription": "Restore faded, damaged old photos and bring memories back to life."
+  },
+  {
+   "id": "ca.abstarstudio.passportphoto",
+   "name": "Passport Photo Maker",
+   "type": "app",
+   "packageName": "ca.abstarstudio.passportphoto",
+   "categoryId": "A07",
+   "familyId": "passport_photo",
+   "status": "LIVE",
+   "storeUrl": "https://play.google.com/store/apps/details?id=ca.abstarstudio.passportphoto",
+   "icon": "icons/ca.abstarstudio.passportphoto.webp",
+   "tagline": "ID photos at home",
+   "shortDescription": "Make compliant passport and ID photos at home in minutes."
+  },
+  {
+   "id": "ca.abstarstudio.homeinventory",
+   "name": "A&B Home Inventory & Proof",
+   "type": "app",
+   "packageName": "ca.abstarstudio.homeinventory",
+   "categoryId": "A08",
+   "familyId": "home_inventory",
+   "status": "LIVE",
+   "storeUrl": "https://play.google.com/store/apps/details?id=ca.abstarstudio.homeinventory",
+   "icon": "icons/ca.abstarstudio.homeinventory.webp",
+   "tagline": "Rooms, items & receipts, catalogued",
+   "shortDescription": "Catalogue your rooms, belongings and receipts as proof for insurance."
+  }
+ ],
+ "placements": [
+  {
+   "surface": "game",
+   "sections": [
+    {
+     "id": "similar",
+     "title": "More Like This",
+     "source": "same family first, then same category",
+     "maxItems": 6
+    },
+    {
+     "id": "new_release",
+     "title": "New Release",
+     "source": "LIVE products released within rotationConfig.newReleaseWindowDays",
+     "maxItems": 1
+    },
+    {
+     "id": "studio_picks",
+     "title": "Studio Picks",
+     "source": "curated selection rotated for exposure fairness",
+     "maxItems": 6
+    },
+    {
+     "id": "browse_categories",
+     "title": "Browse by Category",
+     "source": "game taxonomy categories",
+     "pageSize": 12
+    }
+   ]
+  },
+  {
+   "surface": "app",
+   "sections": [
+    {
+     "id": "related",
+     "title": "Related",
+     "source": "same family first, then same category",
+     "maxItems": 6
+    },
+    {
+     "id": "new_app",
+     "title": "New App",
+     "source": "LIVE products released within rotationConfig.newReleaseWindowDays",
+     "maxItems": 1
+    },
+    {
+     "id": "recommended_tools",
+     "title": "Recommended Tools",
+     "source": "curated selection rotated for exposure fairness",
+     "maxItems": 6
+    },
+    {
+     "id": "browse_categories",
+     "title": "Browse Categories",
+     "source": "app taxonomy categories",
+     "pageSize": 12
+    }
+   ]
+  },
+  {
+   "surface": "search",
+   "pageSize": 12
+  }
+ ],
+ "rotationConfig": {
+  "windowDays": 7,
+  "newReleaseWindowDays": 28,
+  "similarMaxItems": 6,
+  "studioPicksMaxItems": 6,
+  "categoryPageSize": 12,
+  "searchPageSize": 12,
+  "frequencyCap": {
+   "impressions": 3,
+   "days": 7
+  },
+  "dismissalDays": 30,
+  "exposureFairnessEnabled": true
+ }
+}
